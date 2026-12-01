@@ -129,6 +129,6 @@ Feature Importance Analysis
 AI & Data Science Undergraduate
 JECRC University, Jaipur
 
-LinkedIn: [www.linkedin.com/in/abhi-shah-9974a3232](http://www.linkedin.com/in/abhi-shah-9974a3232)
+LinkedIn: [www.linkedin.com/in/abhishah9784](http://www.linkedin.com/in/abhishah9784)
 
 GitHub: https://github.com/abhishah9784
